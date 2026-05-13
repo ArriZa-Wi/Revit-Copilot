@@ -1,0 +1,5 @@
+title: Modeless Dummy Copilot
+tooltip: Modeless dummy extension to test ExternalEvent pattern
+author: Your Name
+description: >
+  Modeless Revit AI Copilot dummy used to prototype the ExternalEvent-based UI pattern.

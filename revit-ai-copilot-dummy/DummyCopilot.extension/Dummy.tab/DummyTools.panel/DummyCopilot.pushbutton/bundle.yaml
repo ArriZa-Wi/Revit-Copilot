@@ -1,0 +1,5 @@
+title: Dummy Copilot
+tooltip: Simple dummy extension to test modal vs modeless behavior
+author: Your Name
+description: >
+  Dummy Revit AI Copilot window for experimenting with pyRevit UI patterns.

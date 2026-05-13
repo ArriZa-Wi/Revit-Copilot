@@ -1,0 +1,44 @@
+<!-- DummyWindow.xaml -->
+<Window
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Dummy Copilot"
+    Height="320"
+    Width="480"
+    ResizeMode="CanResize">
+  <Grid Margin="10">
+    <Grid.RowDefinitions>
+      <RowDefinition Height="Auto"/>
+      <RowDefinition Height="Auto"/>
+      <RowDefinition Height="*"/>
+    </Grid.RowDefinitions>
+
+    <!-- Buttons row -->
+    <StackPanel Orientation="Horizontal" Grid.Row="0" Margin="0,0,0,5">
+      <Button x:Name="CountWallsButton"
+              Content="Count Walls"
+              Width="100"
+              Margin="0,0,5,0"
+              Click="OnCountWalls"/>
+      <Button x:Name="TagWallsButton"
+              Content="Tag Selected Walls"
+              Width="140"
+              Click="OnTagSelectedWalls"/>
+    </StackPanel>
+
+    <!-- Session label -->
+    <TextBlock x:Name="SessionLabel"
+               Grid.Row="1"
+               Text="Session:"
+               Margin="0,0,0,5"/>
+
+    <!-- Output log -->
+    <TextBox x:Name="OutputBox"
+             Grid.Row="2"
+             AcceptsReturn="True"
+             VerticalScrollBarVisibility="Auto"
+             HorizontalScrollBarVisibility="Auto"
+             IsReadOnly="True"
+             TextWrapping="Wrap"/>
+  </Grid>
+</Window>
